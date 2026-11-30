@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>FORMS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="formbox">
+            <div>
+                <h1>Login</h1>
+                <label> Email</label><br>
+                <input type="email" id="email" placeholder="email"><br>
+                <br>
+                <label> Password</label><br>
+                <input type="password" id="password" placeholder="password">
+                <br><br>
+                <button onclick="loging()">Login</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        function loging() {
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            if (email === "" || password === "") {
+                alert("login faile. please complete all field");
+            } else {
+                console.log("login button clicked!\nemail: " + email + "password;" + password);
+            }
+        }
+    </script>
+    <br>
+    <div class="formbox2">
+        <h1 class="basicdetails">Basic Details</h1>
+        <div>
+            <label> Name</label><br>
+            <input type="text" id="Name" placeholder="Enter your Name"><br>
+            <label>Email</label><br>
+            <input type="Email" id="Email" placeholder="Enter your Email"><br>
+            <label> MobileNumber</label><br>
+            <input type="number" id="MobileNumber" placeholder=" Mobile Number"><br>
+            <label>Age</label><br>
+            <input type="number" id="Age" placeholder="Age"><br>
+            <label> D.O.B</label><br>
+            <input type="date" placeholder="D.O.B"><br>
+            <div>
+                <label> Gender :</label>
+                
+                <input type="radio" name="Gender" value="male">male
+                <input type="radio" name=" Gender" value="female"> female
+            </div>
+            <label> Skills :</label><br>
+            <input type="checkbox">HTML
+            <input type="checkbox">CSS
+            <br><br><br>
+            <button onclick="Submit()">Submit</button>
+
+        </div>
+    </div>
+    <script>
+        function Submit() {
+            let Name = document.getElementById("Name").value;
+            let Email = document.getElementById("Email").value;
+            let MobileNumber = document.getElementById("MobileNumber").value;
+            let Age = document.getElementById("Age").value;
+            if (Name === "" || Email === "" || MobileNumber === "" || Age === "") {
+                alert("please fill in all details correctly");
+            } else {
+                alert("please fill all fields");
+                console.log("name; " + Name + "email;" + Email + "mobilenumber;" + MobileNumber + "age;" + Age);
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,4 @@
+===== MOVIE BOOKING =====
+Movie: Asuran
+Tickets: 2
+Total: 300 

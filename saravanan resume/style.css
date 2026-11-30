@@ -1,0 +1,9 @@
+#edu {
+    margin-top: 10px;
+}
+
+#crd1,#crd2,#crd3 {
+    border: 1px solid #0f0f0f;
+    height: 160px;
+}
+

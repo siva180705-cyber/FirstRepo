@@ -1,0 +1,44 @@
+.container{
+    margin-top: 70px;
+}
+
+.row{
+    align-items: center;
+}
+.row img{
+    width: 50%;
+    /* max-width: 350px;
+    height: auto; */
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.row h1{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.row ul{
+    font-size: 18px;
+    line-height: 32px;
+    font-weight: bold;
+}
+body{
+    background-color: #d6a21c;
+}
+li{
+    padding-bottom: 10px;
+}
+
+.card-1{
+    border-radius: 10px;
+    background-color:#0f172a ;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+}
+/* @media screen and (max-width:767px) {
+    .card-1{
+        height: fit-content;
+    }
+} */
+    

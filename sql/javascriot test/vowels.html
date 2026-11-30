@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Count Vowels</title>
+</head>
+<body>
+
+    <h1>Count Vowels</h1>
+
+    <input type="text" id="vowels" placeholder="Enter a word or sentence">
+
+    <button onclick="countVowels()">Count Vowels</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        let countVowels = () => {
+            let vowels = document.getElementById("vowels").value
+            let count = 0
+            for (let char of vowels.toLowerCase()) {
+                if ("aeiou".includes(char)) {
+                    count++
+                }
+            }
+            document.getElementById("result").textContent =
+                "Total Vowels: " + count
+        }
+    </script>
+</body>
+</html>

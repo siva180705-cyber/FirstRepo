@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="student">saravanan </p>
+    <p class="student">ajay </p>
+    <p class="student">dinesh </p>
+    <p class="student">venkatesh </p>
+    <p class="student">siva</p>
+</body>
+<script>
+    let students = document.querySelectorAll(".student");
+    for (let i = 0; i < students.length; i++) {
+        students[i].textContent = "Student: " + students[i].textContent;
+    }
+</script>
+</html>

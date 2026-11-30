@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">Display a paragraph and create two buttons: Increase Size and Decrease Size. When the user clicks the buttons, increase or decrease the paragraph's font size.
+Concepts: Functions, DOM Manipulation, Events</p>
+<button type="button" onclick="Increase()">Increase</button>
+<button type="button" onclick="Decreaase()">Decreaase</button>
+</body>
+
+<script>
+    function Increase() {
+  document.getElementById("para").style.fontSize = "x-large";
+}
+function Decreaase(){
+    document.getElementById("para").style.fontSize = "x-small"
+}
+</script>
+
+</html>
+
+

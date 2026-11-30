@@ -1,0 +1,30 @@
+body{
+    background-color: #d6a21c;
+} 
+.row ul{
+   
+    font-weight: bold;
+    line-height: 40px;
+}
+h2{
+    font-weight: bold;
+}
+.para ul{
+    list-style: none;
+    background-color: #0f172a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 70%;
+    margin: auto;
+}
+.para li{
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight:bold ;
+    color: white;
+}
+.para ul li::before{
+    content: "★";
+    color:#7952b4 ;
+    margin-right: 20px;
+}

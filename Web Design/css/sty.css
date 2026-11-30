@@ -1,0 +1,19 @@
+body{
+     background-color: #d6a21c;
+}
+.row ol{ 
+    font-weight: bold;
+    line-height: 40px;
+    font-size: 18px;
+    padding-top: 20px;
+    
+}
+.card-1{
+    background-color:#0f172a ;
+    padding: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    height: 350px;
+    line-height: 30px;
+}

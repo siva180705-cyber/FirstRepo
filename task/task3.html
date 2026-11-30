@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="color">Paragraphs Color Chamge</p>
+    <p class="color">Paragraphs Color Chamge</p>
+    <p class="color">Paragraphs Color Chamge</p>
+</body>
+
+<script>
+    let paragraphs = document.getElementsByClassName("color")
+    for (let i = 0; i < paragraphs.length; i++) {
+        paragraphs[i].style.color = "red"
+    }
+</script>
+</html>
